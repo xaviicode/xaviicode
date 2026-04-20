@@ -10,7 +10,7 @@
 
 ## ✨ Sobre mí
 
-Soy Oscar Javier López Gómez, DevOps Engineer con 2 años de experiencia en automatización de pipelines CI/CD, Azure DevOps y despliegue de aplicaciones .NET en Azure. Actualmente me desempeño como **Configuration Management Analyst DevOps en SQDM**, donde gestiono pipelines, estrategias de ramas y procesos de entrega continua.
+Soy Oscar López, DevOps Engineer con 2 años de experiencia en automatización de pipelines CI/CD, Azure DevOps y despliegue de aplicaciones .NET en Azure. Actualmente me desempeño como **Configuration Management Analyst DevOps en SQDM**, donde gestiono pipelines, estrategias de ramas y procesos de entrega continua.
 
 Ofrezco servicios freelance puntuales para equipos que necesitan automatizar sin tener un DevOps dedicado: configuración de pipelines CI/CD, automatización con PowerShell/Bash y CI/CD para proyectos Salesforce — un nicho con muy poca competencia en Latam.
 
