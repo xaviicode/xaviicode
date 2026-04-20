@@ -10,41 +10,56 @@
 
 ## ✨ Sobre mí
 
-Soy Oscar Javier López Gómez, desarrollador Full Stack en formación, con una profunda pasión por la tecnología, el desarrollo personal y el servicio a los demás. Tengo experiencia en seguridad electrónica, lo que me ha enseñado a desarrollar con visión crítica y funcional.
+Soy Oscar Javier López Gómez, DevOps Engineer con 2 años de experiencia en automatización de pipelines CI/CD, Azure DevOps y despliegue de aplicaciones .NET en Azure. Actualmente me desempeño como **Configuration Management Analyst DevOps en SQDM**, donde gestiono pipelines, estrategias de ramas y procesos de entrega continua.
 
-Actualmente trabajo con tecnologías como C# y React.js, y estoy explorando el mundo DevOps a través de Azure DevOps, GitHub Actions y plataformas como Salesforce, Mulesoft y Boomi. También soy un amante de la música, el running y la mentoría personal. Mi fe católica es el centro que guía mis decisiones y mi vida diaria.
+Ofrezco servicios freelance puntuales para equipos que necesitan automatizar sin tener un DevOps dedicado: configuración de pipelines CI/CD, automatización con PowerShell/Bash y CI/CD para proyectos Salesforce — un nicho con muy poca competencia en Latam.
+
+Mi fe católica es el centro que guía mis decisiones y mi vida diaria. También soy amante de la música, el running y la mentoría personal.
+
+📍 Colombia | Disponible remote para proyectos en Latam
 
 ---
 
 ## 🔧 Habilidades y tecnologías
 
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
+![YAML](https://img.shields.io/badge/YAML_Pipelines-CC2927?style=for-the-badge&logo=yaml&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce_CI/CD-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
-![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0078D7?style=for-the-badge&logo=azuredevops&logoColor=white)
-![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
-![MuleSoft](https://img.shields.io/badge/MuleSoft-1F2E5E?style=for-the-badge&logo=mulesoft&logoColor=white)
-![Boomi](https://img.shields.io/badge/Boomi-001C4C?style=for-the-badge&logo=boomi&logoColor=white)
+![Bicep](https://img.shields.io/badge/Bicep_IaC-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
 ---
 
 ## 🚀 Proyectos destacados
 
-### 🧠 Extracción de Datos con C# desde Azure DevOps
-Desarrollando una aplicación de escritorio en C# para extraer y organizar información de repositorios y pipelines desde Azure DevOps. Este proyecto busca facilitar la auditoría y trazabilidad del ciclo DevOps en equipos técnicos.  
-🔧 Tecnologías: C#, .NET, Azure DevOps REST API
+### ☁️ Salesforce CI/CD con Azure DevOps
+Pipeline completo para despliegue en Salesforce usando SFDX y Azure DevOps: validación automática en PRs, despliegue controlado a sandbox y producción con autenticación JWT. Uno de los pocos ejemplos públicos de este stack en Latam.  
+🔧 Tecnologías: Azure DevOps YAML, Salesforce CLI (SFDX), Git  
+🔗 [Ver repositorio](https://github.com/xaviicode/salesforce-cicd-azure-devops)
 
-### 🎬 Netflix Clone (React)
-Clon visual y funcional de la interfaz de Netflix, con páginas de login, registro y navegación de contenido dinámico. Ideal para practicar el manejo de rutas, componentes y estado.  
-🔗 [Ver proyecto](https://github.com/xaviicode/netflix-clone)
+### 🔧 DevOps Starter Kit — .NET + Docker + Azure DevOps
+Template listo para usar que cualquier equipo con app .NET puede adoptar: pipeline multi-stage (Build → Test → Docker → Deploy), Dockerfile optimizado y README profesional. Diseñado como punto de partida para proyectos reales.  
+🔧 Tecnologías: .NET 4.8 / .NET 8, Docker, Azure DevOps YAML, Azure Web Apps  
+🔗 [Ver repositorio](https://github.com/xaviicode/dotnet-azure-devops-starter)
 
-### 🌐 Blog personal en React
-Construyendo un blog profesional con React, donde comparto experiencias de desarrollo, reflexiones personales y tips de tecnología.
+---
+
+## 💼 Servicios Freelance
+
+> Servicios puntuales con alcance claro y entrega en días, no semanas.
+
+- ✅ **Pipeline CI/CD** — configuración completa en Azure DevOps (YAML multi-stage, artefactos, despliegue)
+- ✅ **CI/CD para Salesforce** — SFDX + Azure DevOps, validación en PR y despliegue controlado
+- ✅ **Automatización de scripts** — PowerShell/Bash para tareas repetitivas, despliegues y backups
+
+📩 ¿Tienes un proyecto? Escríbeme: **xavilopez1612@gmail.com**
 
 ---
 
@@ -58,10 +73,10 @@ Construyendo un blog profesional con React, donde comparto experiencias de desar
 
 ## 🤝 ¿Colaboramos?
 
-Estoy abierto a colaboraciones, desafíos de código o propuestas que me ayuden a seguir creciendo y aportar valor. Si estás construyendo algo grande (¡o pequeño pero potente!), hablemos.
+Estoy abierto a colaboraciones, proyectos freelance o propuestas que generen valor real. Si tu equipo necesita pipelines, automatización o CI/CD para Salesforce, hablemos.
 
 📩 **xavilopez1612@gmail.com**  
-🔗 [LinkedIn](https://www.linkedin.com/in/oscar-l%C3%B3pez-08a355a3/)
+🔗 [LinkedIn](https://www.linkedin.com/in/oscar-javier-l%C3%B3pez-g%C3%B3mez-08a355a3/)
 
 ---
 
